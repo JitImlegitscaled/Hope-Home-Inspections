@@ -1,0 +1,8 @@
+node_modules/
+temporary screenshots/
+*.png
+serve.mjs
+screenshot.mjs
+CLAUDE.md
+package.json
+package-lock.json
